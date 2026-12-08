@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lodwar Print &amp; Stationery | Printing Services in Lodwar, Kenya</title>
+  <meta name="description" content="Banner printing, custom T-shirts, school exams, business cards, photocopying, and stationery on Lodwar Main Street." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- <a href="#main-content" class="skip-link">Skip to main content</a> -->
+
+ <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-badge" aria-hidden="true">CMYK</span>
+        <div>
+          <h1 id="biz-name">Lodwar Print &amp; Stationery</h1>
+          <p id="biz-tagline" class="tagline">Fast, Reliable Printing &amp; Stationery on Lodwar Main Street</p>
+        </div>
+      </div>
+
+      <button
+        type="button"
+        id="nav-toggle"
+        class="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="main-nav"
+      >
+        <span class="hamburger-lines" aria-hidden="true"></span>
+      </button>
+
+      <nav id="main-nav" aria-label="Primary Navigation" class="main-nav">
+        <a href="#services">Services &amp; Prices</a>
+        <a href="#how-it-works">How to Order</a>
+        <a href="#quote-builder">Quick Quote</a>
+        <a href="#contact">Location</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <!-- <span class="pill">Serving Lodwar &amp; Turkana County</span> -->
+          <h2>Quality Printing, Done On Time.</h2>
+          <p>From durable outdoor banners and school exams to custom T-shirts and everyday office stationery—order via WhatsApp or walk into our Main Street shop.</p>
+          <div class="hero-actions">
+            <a id="hero-whatsapp-btn" href="#quote-builder" class="btn btn-whatsapp" target="_blank" rel="noopener">
+              Order on WhatsApp
+            </a>
+            <a href="#services" class="btn btn-secondary">View Price List</a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Shop Quick Info">
+          <h3>Shop Hours &amp; Walk-Ins</h3>
+          <p id="biz-hours">Mon – Sat: 7:30 AM – 6:30 PM</p>
+          <hr />
+          <h3>Location</h3>
+          <p id="biz-location">Lodwar Main Street, Lodwar, Kenya</p>
+          <hr />
+          <h3>Direct Line</h3>
+          <p><a id="biz-phone" href="tel:+254700000000">+254 700 000 000</a></p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Services & Prices -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Services &amp; Price Guide (KES)</h2>
+          <p id="price-notice" class="notice-banner">Loading current shop prices...</p>
+        </div>
+        <div id="services-grid" class="services-grid" aria-live="polite">
+          <!-- Populated dynamically from prices / web app -->
+        </div>
+      </div>
+    </section>
+
+    <!-- How Ordering Works -->
+    <section id="how-it-works" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>How Ordering Works</h2>
+          <p>Three simple steps from artwork to collection.</p>
+        </div>
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-num">1</span>
+            <h3>Send Details or Visit</h3>
+            <p>Send your document, design, or job details on WhatsApp—or bring a flash disk or paper copy to our Lodwar Main Street counter.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">2</span>
+            <h3>Confirm Quote &amp; Job ID</h3>
+            <p>We confirm the exact cost in KES and give you a unique <strong>Job ID</strong> and collection time.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">3</span>
+            <h3>Print &amp; Collect</h3>
+            <p>Pay via M-Pesa or cash and collect your finished print job on schedule.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive WhatsApp Quote Builder -->
+    <section id="quote-builder" class="section">
+      <div class="container">
+        <div class="quote-box">
+          <div>
+            <h2>Send a Quick WhatsApp Order</h2>
+            <p>Select a service and quantity to generate a ready-to-send WhatsApp message.</p>
+          </div>
+          <form id="whatsapp-form" class="quote-form">
+            <div class="form-group">
+              <label for="customer-name">Your Name / School / Organization</label>
+              <input type="text" id="customer-name" name="customerName" placeholder="e.g., St. Teresa Primary / John Ekai" required />
+            </div>
+            <div class="form-group">
+              <label for="service-select">Service Needed</label>
+              <select id="service-select" name="serviceSelect" required>
+                <!-- Populated dynamically -->
+              </select>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="job-qty">Quantity</label>
+                <input type="number" id="job-qty" name="jobQty" min="1" value="1" required />
+              </div>
+              <div class="form-group">
+                <label for="due-date">When Needed?</label>
+                <input type="date" id="due-date" name="dueDate" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="job-notes">Extra Details (Size, Colors, Text)</label>
+              <textarea id="job-notes" name="jobNotes" rows="3" placeholder="e.g., 2m x 1m banner, blue background, need by tomorrow afternoon"></textarea>
+            </div>
+            <div class="estimate-bar">
+              <span>Estimated Total:</span>
+              <strong id="estimated-total">KES 0</strong>
+            </div>
+            <button type="submit" class="btn btn-whatsapp btn-full">Send Order via WhatsApp</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Location -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-grid">
+        <div>
+          <h2>Visit Our Shop</h2>
+          <p><strong>Address:</strong> <span id="footer-location">Lodwar Main Street, Lodwar, Kenya</span></p>
+          <p><strong>Working Hours:</strong> <span id="footer-hours">Mon – Sat: 7:30 AM – 6:30 PM</span></p>
+          <p><strong>Phone / WhatsApp:</strong> <a id="footer-phone" href="tel:+254700000000">+254 700 000 000</a></p>
+          <p class="small-note">Bulk school exam and NGO tender inquiries welcome. Ask at the front desk for sample paper stocks.</p>
+        </div>
+        <div class="map-placeholder" role="region" aria-label="Shop Directions">
+          <h3>Easy to Find on Main Street</h3>
+          <p>Located right along Lodwar Main Street in the town center, accessible by boda-boda or foot.</p>
+          <a id="contact-whatsapp-btn" href="#quote-builder" class="btn btn-primary" target="_blank" rel="noopener">Chat With Counter Staff</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="current-year">2026</span> <span id="copyright-name">Lodwar Print &amp; Stationery</span>. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="./scripts.js"></script>
+</body>
+</html>
