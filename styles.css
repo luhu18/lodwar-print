@@ -105,6 +105,11 @@ textarea {
   flex-wrap: wrap;
 }
 
+.brand-logo {
+  flex-shrink: 0;
+  display: block;
+}
+
 .brand {
   display: flex;
   align-items: center;
